@@ -2,6 +2,8 @@
 
 A Windows desktop application (C#, WinForms, .NET 6) to browse and manage files in Azure Blob Storage.
 
+I used this tool to replace Azure Storage Explorer specially for search features and opening LZ4 files...
+
 ## Features
 
 - Several connections at once: connection string, shared key or SAS URL, with a read-only option
